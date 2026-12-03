@@ -1,0 +1,13 @@
+[package]
+name = "scanbench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rayon = "1.8.1"
+# Point this at a checkout of the rayon-scan revision to measure.
+rayon-scan = { path = "../rayon-scan" }
+ndarray = "0.15.6"
+
+[profile.release]
+debug = true
