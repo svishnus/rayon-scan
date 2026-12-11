@@ -2,6 +2,7 @@
 name = "scanbench"
 version = "0.1.0"
 edition = "2021"
+default-run = "scanbench"
 
 [dependencies]
 rayon = "1.8.1"

@@ -1,0 +1,264 @@
+head|1|add 10k,min_len100 fmi|0.0967
+head|1|add 100k fmi|0.4076
+head|1|add 100k chunks1024-fmi|0.1512
+head|1|add 1M fmi|0.8407
+head|1|add 1M chunks1024-fmi|0.6022
+head|1|add 1M filter (control)|0.8880
+head|1|add 50M fmi|20.2790
+head|1|add 50M chunks1024-fmi|19.9674
+head|1|Box 2M fmi|18.7545
+head|1|Box 2M chunks1024-fmi|20.9808
+head|1|Box 2M filter (control)|22.3670
+noc|1|add 10k,min_len100 fmi|0.1012
+noc|1|add 100k fmi|0.4642
+noc|1|add 100k chunks1024-fmi|0.1934
+noc|1|add 1M fmi|1.1998
+noc|1|add 1M chunks1024-fmi|0.9802
+noc|1|add 1M filter (control)|0.8843
+noc|1|add 50M fmi|38.6276
+noc|1|add 50M chunks1024-fmi|37.9805
+noc|1|Box 2M fmi|23.1183
+noc|1|Box 2M chunks1024-fmi|21.3232
+noc|1|Box 2M filter (control)|22.5836
+noc|2|add 10k,min_len100 fmi|0.0981
+noc|2|add 100k fmi|0.4902
+noc|2|add 100k chunks1024-fmi|0.1935
+noc|2|add 1M fmi|1.2189
+noc|2|add 1M chunks1024-fmi|0.9830
+noc|2|add 1M filter (control)|0.8718
+noc|2|add 50M fmi|37.7297
+noc|2|add 50M chunks1024-fmi|38.7880
+noc|2|Box 2M fmi|22.3941
+noc|2|Box 2M chunks1024-fmi|21.9394
+noc|2|Box 2M filter (control)|22.2425
+head|2|add 10k,min_len100 fmi|0.0970
+head|2|add 100k fmi|0.4158
+head|2|add 100k chunks1024-fmi|0.1510
+head|2|add 1M fmi|0.8414
+head|2|add 1M chunks1024-fmi|0.6009
+head|2|add 1M filter (control)|0.8618
+head|2|add 50M fmi|19.4791
+head|2|add 50M chunks1024-fmi|19.8539
+head|2|Box 2M fmi|19.0299
+head|2|Box 2M chunks1024-fmi|21.4109
+head|2|Box 2M filter (control)|23.1022
+head|3|add 10k,min_len100 fmi|0.0943
+head|3|add 100k fmi|0.3955
+head|3|add 100k chunks1024-fmi|0.1470
+head|3|add 1M fmi|0.8283
+head|3|add 1M chunks1024-fmi|0.5809
+head|3|add 1M filter (control)|0.8490
+head|3|add 50M fmi|19.7563
+head|3|add 50M chunks1024-fmi|20.0733
+head|3|Box 2M fmi|19.1012
+head|3|Box 2M chunks1024-fmi|23.8748
+head|3|Box 2M filter (control)|21.7355
+noc|3|add 10k,min_len100 fmi|0.0993
+noc|3|add 100k fmi|0.4638
+noc|3|add 100k chunks1024-fmi|0.2023
+noc|3|add 1M fmi|1.2272
+noc|3|add 1M chunks1024-fmi|0.9900
+noc|3|add 1M filter (control)|0.8700
+noc|3|add 50M fmi|38.7900
+noc|3|add 50M chunks1024-fmi|37.5413
+noc|3|Box 2M fmi|25.1029
+noc|3|Box 2M chunks1024-fmi|25.3373
+noc|3|Box 2M filter (control)|24.8006
+noc|4|add 10k,min_len100 fmi|0.1015
+noc|4|add 100k fmi|0.5190
+noc|4|add 100k chunks1024-fmi|0.2067
+noc|4|add 1M fmi|1.4221
+noc|4|add 1M chunks1024-fmi|1.1454
+noc|4|add 1M filter (control)|0.9824
+noc|4|add 50M fmi|46.4065
+noc|4|add 50M chunks1024-fmi|39.8413
+noc|4|Box 2M fmi|24.2796
+noc|4|Box 2M chunks1024-fmi|21.8521
+noc|4|Box 2M filter (control)|23.3073
+head|4|add 10k,min_len100 fmi|0.0982
+head|4|add 100k fmi|0.4185
+head|4|add 100k chunks1024-fmi|0.1530
+head|4|add 1M fmi|0.8587
+head|4|add 1M chunks1024-fmi|0.6179
+head|4|add 1M filter (control)|0.9092
+head|4|add 50M fmi|21.7699
+head|4|add 50M chunks1024-fmi|20.5810
+head|4|Box 2M fmi|19.5781
+head|4|Box 2M chunks1024-fmi|24.4428
+head|4|Box 2M filter (control)|22.9273
+head|5|add 10k,min_len100 fmi|0.0987
+head|5|add 100k fmi|0.4232
+head|5|add 100k chunks1024-fmi|0.1489
+head|5|add 1M fmi|0.8637
+head|5|add 1M chunks1024-fmi|0.6198
+head|5|add 1M filter (control)|0.8930
+head|5|add 50M fmi|19.8486
+head|5|add 50M chunks1024-fmi|19.9129
+head|5|Box 2M fmi|19.2755
+head|5|Box 2M chunks1024-fmi|23.7115
+head|5|Box 2M filter (control)|23.0534
+noc|5|add 10k,min_len100 fmi|0.1009
+noc|5|add 100k fmi|0.4666
+noc|5|add 100k chunks1024-fmi|0.1949
+noc|5|add 1M fmi|1.2369
+noc|5|add 1M chunks1024-fmi|1.0110
+noc|5|add 1M filter (control)|0.8645
+noc|5|add 50M fmi|40.1972
+noc|5|add 50M chunks1024-fmi|39.4583
+noc|5|Box 2M fmi|23.4172
+noc|5|Box 2M chunks1024-fmi|20.8648
+noc|5|Box 2M filter (control)|23.2874
+noc|6|add 10k,min_len100 fmi|0.1028
+noc|6|add 100k fmi|0.5019
+noc|6|add 100k chunks1024-fmi|0.2520
+noc|6|add 1M fmi|1.2134
+noc|6|add 1M chunks1024-fmi|1.0021
+noc|6|add 1M filter (control)|0.9065
+noc|6|add 50M fmi|39.6120
+noc|6|add 50M chunks1024-fmi|38.3225
+noc|6|Box 2M fmi|27.7666
+noc|6|Box 2M chunks1024-fmi|21.7767
+noc|6|Box 2M filter (control)|26.2342
+head|6|add 10k,min_len100 fmi|0.0938
+head|6|add 100k fmi|0.3968
+head|6|add 100k chunks1024-fmi|0.1487
+head|6|add 1M fmi|0.8544
+head|6|add 1M chunks1024-fmi|0.5968
+head|6|add 1M filter (control)|0.8837
+head|6|add 50M fmi|20.3430
+head|6|add 50M chunks1024-fmi|20.5980
+head|6|Box 2M fmi|19.2028
+head|6|Box 2M chunks1024-fmi|21.3797
+head|6|Box 2M filter (control)|21.8021
+head|7|add 10k,min_len100 fmi|0.0946
+head|7|add 100k fmi|0.4045
+head|7|add 100k chunks1024-fmi|0.1472
+head|7|add 1M fmi|0.8273
+head|7|add 1M chunks1024-fmi|0.6057
+head|7|add 1M filter (control)|0.9779
+head|7|add 50M fmi|23.1417
+head|7|add 50M chunks1024-fmi|22.4129
+head|7|Box 2M fmi|19.8359
+head|7|Box 2M chunks1024-fmi|24.0257
+head|7|Box 2M filter (control)|24.1002
+noc|7|add 10k,min_len100 fmi|0.1017
+noc|7|add 100k fmi|0.4703
+noc|7|add 100k chunks1024-fmi|0.2078
+noc|7|add 1M fmi|1.2710
+noc|7|add 1M chunks1024-fmi|0.9989
+noc|7|add 1M filter (control)|0.8920
+noc|7|add 50M fmi|39.6799
+noc|7|add 50M chunks1024-fmi|37.3725
+noc|7|Box 2M fmi|21.0563
+noc|7|Box 2M chunks1024-fmi|24.1585
+noc|7|Box 2M filter (control)|24.9420
+noc|8|add 10k,min_len100 fmi|0.0991
+noc|8|add 100k fmi|0.4578
+noc|8|add 100k chunks1024-fmi|0.1968
+noc|8|add 1M fmi|1.2363
+noc|8|add 1M chunks1024-fmi|0.9830
+noc|8|add 1M filter (control)|0.9250
+noc|8|add 50M fmi|38.1700
+noc|8|add 50M chunks1024-fmi|38.1557
+noc|8|Box 2M fmi|24.0911
+noc|8|Box 2M chunks1024-fmi|21.7813
+noc|8|Box 2M filter (control)|24.5582
+head|8|add 10k,min_len100 fmi|0.0948
+head|8|add 100k fmi|0.3951
+head|8|add 100k chunks1024-fmi|0.1481
+head|8|add 1M fmi|0.8088
+head|8|add 1M chunks1024-fmi|0.6000
+head|8|add 1M filter (control)|0.8462
+head|8|add 50M fmi|20.4187
+head|8|add 50M chunks1024-fmi|20.5191
+head|8|Box 2M fmi|19.2054
+head|8|Box 2M chunks1024-fmi|21.4574
+head|8|Box 2M filter (control)|22.0941
+head|9|add 10k,min_len100 fmi|0.0963
+head|9|add 100k fmi|0.4012
+head|9|add 100k chunks1024-fmi|0.1500
+head|9|add 1M fmi|0.8343
+head|9|add 1M chunks1024-fmi|0.6168
+head|9|add 1M filter (control)|0.8645
+head|9|add 50M fmi|19.6996
+head|9|add 50M chunks1024-fmi|19.9631
+head|9|Box 2M fmi|18.7646
+head|9|Box 2M chunks1024-fmi|22.5252
+head|9|Box 2M filter (control)|22.7199
+noc|9|add 10k,min_len100 fmi|0.1007
+noc|9|add 100k fmi|0.4598
+noc|9|add 100k chunks1024-fmi|0.1966
+noc|9|add 1M fmi|1.2544
+noc|9|add 1M chunks1024-fmi|0.9913
+noc|9|add 1M filter (control)|0.8660
+noc|9|add 50M fmi|37.5242
+noc|9|add 50M chunks1024-fmi|38.0003
+noc|9|Box 2M fmi|25.4590
+noc|9|Box 2M chunks1024-fmi|21.5527
+noc|9|Box 2M filter (control)|25.3145
+noc|10|add 10k,min_len100 fmi|0.0995
+noc|10|add 100k fmi|0.4522
+noc|10|add 100k chunks1024-fmi|0.1985
+noc|10|add 1M fmi|1.3301
+noc|10|add 1M chunks1024-fmi|0.9826
+noc|10|add 1M filter (control)|0.8607
+noc|10|add 50M fmi|37.7512
+noc|10|add 50M chunks1024-fmi|37.8699
+noc|10|Box 2M fmi|25.2137
+noc|10|Box 2M chunks1024-fmi|21.5912
+noc|10|Box 2M filter (control)|24.0990
+head|10|add 10k,min_len100 fmi|0.0948
+head|10|add 100k fmi|0.3951
+head|10|add 100k chunks1024-fmi|0.1475
+head|10|add 1M fmi|0.8227
+head|10|add 1M chunks1024-fmi|0.6017
+head|10|add 1M filter (control)|0.8790
+head|10|add 50M fmi|20.2081
+head|10|add 50M chunks1024-fmi|19.9415
+head|10|Box 2M fmi|19.5459
+head|10|Box 2M chunks1024-fmi|21.7733
+head|10|Box 2M filter (control)|23.4889
+head|11|add 10k,min_len100 fmi|0.0954
+head|11|add 100k fmi|0.3947
+head|11|add 100k chunks1024-fmi|0.1463
+head|11|add 1M fmi|0.8347
+head|11|add 1M chunks1024-fmi|0.6015
+head|11|add 1M filter (control)|0.9038
+head|11|add 50M fmi|20.8252
+head|11|add 50M chunks1024-fmi|20.5768
+head|11|Box 2M fmi|19.0701
+head|11|Box 2M chunks1024-fmi|25.1085
+head|11|Box 2M filter (control)|22.8541
+noc|11|add 10k,min_len100 fmi|0.1012
+noc|11|add 100k fmi|0.4559
+noc|11|add 100k chunks1024-fmi|0.1993
+noc|11|add 1M fmi|1.2440
+noc|11|add 1M chunks1024-fmi|0.9726
+noc|11|add 1M filter (control)|0.8649
+noc|11|add 50M fmi|39.2898
+noc|11|add 50M chunks1024-fmi|38.4564
+noc|11|Box 2M fmi|23.9419
+noc|11|Box 2M chunks1024-fmi|21.3517
+noc|11|Box 2M filter (control)|23.9200
+noc|12|add 10k,min_len100 fmi|0.0994
+noc|12|add 100k fmi|0.4445
+noc|12|add 100k chunks1024-fmi|0.1903
+noc|12|add 1M fmi|1.2207
+noc|12|add 1M chunks1024-fmi|1.0179
+noc|12|add 1M filter (control)|0.8861
+noc|12|add 50M fmi|38.2523
+noc|12|add 50M chunks1024-fmi|37.8809
+noc|12|Box 2M fmi|24.7725
+noc|12|Box 2M chunks1024-fmi|21.6188
+noc|12|Box 2M filter (control)|22.7940
+head|12|add 10k,min_len100 fmi|0.0942
+head|12|add 100k fmi|0.3928
+head|12|add 100k chunks1024-fmi|0.1481
+head|12|add 1M fmi|0.8322
+head|12|add 1M chunks1024-fmi|0.5983
+head|12|add 1M filter (control)|0.9253
+head|12|add 50M fmi|20.5949
+head|12|add 50M chunks1024-fmi|20.4272
+head|12|Box 2M fmi|18.7033
+head|12|Box 2M chunks1024-fmi|23.1858
+head|12|Box 2M filter (control)|23.5585

@@ -11,6 +11,10 @@ Charts, data and harness behind the numbers in the PR that replaces #5.
 - `data/consume_iter.txt`: PR head vs. PR head without the consume_iter commit (`noc1`), 8 rotated rounds.
 - `data/matmul2x2.txt`, `data/uncached.txt`: dedicated 10- and 8-round checks of 2x2 matmul and cheap
   `scan_uncached`, including builds without single changes (`unc_noci`, `unc_seqoff`).
+- `data/consume_iter_unindexed.txt`: the unindexed folder's `consume_iter` with input through `flat_map_iter`
+  (`filter` calls `consume` per item, so the rows above never reach it). `head` = `382a8b0`, `noc` = `382a8b0`
+  without `ScanP1Folder::consume_iter`; 12 rounds, the order swapped each round; rayon 1.8.1.
+  The `filter` rows are controls. Harness: `bench/src/bin/fmi.rs` (`cargo run --release --bin fmi`).
 - Line format: `revision|round|workload|ms`, each value the median of 15–801 runs.
 - `results.csv`: per-stage medians and the final speedup. `plot.py` renders the charts (`uv run plot.py`).
 - `bench/`: the harness. Point `bench/Cargo.toml` at a checkout of the revision to measure, then
