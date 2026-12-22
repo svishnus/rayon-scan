@@ -12,6 +12,12 @@ use std::time::{Duration, Instant};
 // (e.g. matrix products) we switch to parallel after a bounded delay.
 const PARALLEL_AFTER: Duration = Duration::from_micros(50);
 
+// Stay sequential if ops take less than this on average, however long the
+// loop runs. With many threads rayon can make 100k+ chunks, so even integer
+// addition outlasts the budget, but for ops this cheap the parallel version
+// is usually slower.
+const PARALLEL_MIN_OP: Duration = Duration::from_nanos(50);
+
 // Reading the clock costs more than a cheap op, so after the first few
 // iterations only read it this often. Must be a power of two.
 const CLOCK_CHECK_INTERVAL: usize = 16;
@@ -47,7 +53,7 @@ where
         offsets.push(next);
         if let Some(start) = start {
             let check_clock = i.is_power_of_two() || i & (CLOCK_CHECK_INTERVAL - 1) == 0;
-            if check_clock && start.elapsed() > PARALLEL_AFTER {
+            if check_clock && start.elapsed() > PARALLEL_AFTER.max(PARALLEL_MIN_OP * i as u32) {
                 break;
             }
         }
