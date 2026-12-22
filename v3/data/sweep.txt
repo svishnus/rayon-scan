@@ -1,0 +1,1056 @@
+40|3e0f1fc|1|add 10k,min_len100 scan|0.1570
+40|3e0f1fc|1|add 10k,min_len100 unindexed|0.2112
+40|3e0f1fc|1|add 10k,min_len100 uncached|0.0675
+40|3e0f1fc|1|add 100k scan|0.9259
+40|3e0f1fc|1|add 100k unindexed|2.2843
+40|3e0f1fc|1|add 100k uncached|0.7659
+40|3e0f1fc|1|add 1M scan|2.4421
+40|3e0f1fc|1|add 1M unindexed|7.1610
+40|3e0f1fc|1|add 1M uncached|1.1400
+40|3e0f1fc|1|add 50M scan|63.4638
+40|3e0f1fc|1|add 50M unindexed|268.6761
+40|3e0f1fc|1|add 50M uncached|36.7689
+40|3e0f1fc|1|add 50M,min_len n/64 scan|60.6587
+40|3e0f1fc|1|add 50M,min_len n/64 unindexed|265.3345
+40|3e0f1fc|1|add 50M,min_len n/64 uncached|35.5233
+40|3e0f1fc|1|2x2 10M scan|52.0619
+40|3e0f1fc|1|2x2 10M uncached|32.1062
+40|3e0f1fc|1|64x64 2k scan|65.5174
+40|3e0f1fc|1|64x64 2k unindexed|65.3338
+40|3e0f1fc|1|64x64 2k uncached|65.9014
+40|3e0f1fc|1|Box 2M scan|69.8331
+40|3e0f1fc|1|Box 2M unindexed|83.1735
+40|8d987df|1|add 10k,min_len100 scan|0.0674
+40|8d987df|1|add 10k,min_len100 unindexed|0.1186
+40|8d987df|1|add 10k,min_len100 uncached|0.0671
+40|8d987df|1|add 100k scan|0.8759
+40|8d987df|1|add 100k unindexed|2.2342
+40|8d987df|1|add 100k uncached|0.7357
+40|8d987df|1|add 1M scan|2.3462
+40|8d987df|1|add 1M unindexed|7.2991
+40|8d987df|1|add 1M uncached|1.1028
+40|8d987df|1|add 50M scan|63.9202
+40|8d987df|1|add 50M unindexed|266.3498
+40|8d987df|1|add 50M uncached|37.3040
+40|8d987df|1|add 50M,min_len n/64 scan|60.6624
+40|8d987df|1|add 50M,min_len n/64 unindexed|262.8275
+40|8d987df|1|add 50M,min_len n/64 uncached|35.2639
+40|8d987df|1|2x2 10M scan|52.5806
+40|8d987df|1|2x2 10M uncached|32.3882
+40|8d987df|1|64x64 2k scan|7.4154
+40|8d987df|1|64x64 2k unindexed|8.0349
+40|8d987df|1|64x64 2k uncached|7.5062
+40|8d987df|1|Box 2M scan|42.4572
+40|8d987df|1|Box 2M unindexed|66.8146
+80|3e0f1fc|1|add 10k,min_len100 scan|0.4015
+80|3e0f1fc|1|add 10k,min_len100 unindexed|0.6579
+80|3e0f1fc|1|add 10k,min_len100 uncached|0.1713
+80|3e0f1fc|1|add 100k scan|2.3246
+80|3e0f1fc|1|add 100k unindexed|6.2190
+80|3e0f1fc|1|add 100k uncached|3.0140
+80|3e0f1fc|1|add 1M scan|5.1556
+80|3e0f1fc|1|add 1M unindexed|15.6292
+80|3e0f1fc|1|add 1M uncached|4.4572
+80|3e0f1fc|1|add 50M scan|84.1451
+80|3e0f1fc|1|add 50M unindexed|326.8067
+80|3e0f1fc|1|add 50M uncached|56.7838
+80|3e0f1fc|1|add 50M,min_len n/64 scan|74.6837
+80|3e0f1fc|1|add 50M,min_len n/64 unindexed|283.7510
+80|3e0f1fc|1|add 50M,min_len n/64 uncached|43.9875
+80|3e0f1fc|1|2x2 10M scan|74.0755
+80|3e0f1fc|1|2x2 10M uncached|49.9548
+80|3e0f1fc|1|64x64 2k scan|71.3385
+80|3e0f1fc|1|64x64 2k unindexed|71.8474
+80|3e0f1fc|1|64x64 2k uncached|71.5772
+80|3e0f1fc|1|Box 2M scan|92.0585
+80|3e0f1fc|1|Box 2M unindexed|130.3322
+80|8d987df|1|add 10k,min_len100 scan|0.1744
+80|8d987df|1|add 10k,min_len100 unindexed|0.2672
+80|8d987df|1|add 10k,min_len100 uncached|0.1821
+80|8d987df|1|add 100k scan|2.3091
+80|8d987df|1|add 100k unindexed|6.2512
+80|8d987df|1|add 100k uncached|2.9974
+80|8d987df|1|add 1M scan|4.8769
+80|8d987df|1|add 1M unindexed|14.7567
+80|8d987df|1|add 1M uncached|4.0208
+80|8d987df|1|add 50M scan|81.4074
+80|8d987df|1|add 50M unindexed|321.7414
+80|8d987df|1|add 50M uncached|53.2374
+80|8d987df|1|add 50M,min_len n/64 scan|77.1324
+80|8d987df|1|add 50M,min_len n/64 unindexed|277.3487
+80|8d987df|1|add 50M,min_len n/64 uncached|45.1615
+80|8d987df|1|2x2 10M scan|70.1362
+80|8d987df|1|2x2 10M uncached|47.3435
+80|8d987df|1|64x64 2k scan|8.0569
+80|8d987df|1|64x64 2k unindexed|8.7317
+80|8d987df|1|64x64 2k uncached|8.2699
+80|8d987df|1|Box 2M scan|44.6611
+80|8d987df|1|Box 2M unindexed|86.8037
+160|3e0f1fc|1|add 10k,min_len100 scan|0.6775
+160|3e0f1fc|1|add 10k,min_len100 unindexed|0.8829
+160|3e0f1fc|1|add 10k,min_len100 uncached|0.4159
+160|3e0f1fc|1|add 100k scan|3.6455
+160|3e0f1fc|1|add 100k unindexed|11.0380
+160|3e0f1fc|1|add 100k uncached|6.6150
+160|3e0f1fc|1|add 1M scan|9.3403
+160|3e0f1fc|1|add 1M unindexed|31.2365
+160|3e0f1fc|1|add 1M uncached|11.0246
+160|3e0f1fc|1|add 50M scan|100.1312
+160|3e0f1fc|1|add 50M unindexed|389.6463
+160|3e0f1fc|1|add 50M uncached|77.0364
+160|3e0f1fc|1|add 50M,min_len n/64 scan|78.6263
+160|3e0f1fc|1|add 50M,min_len n/64 unindexed|280.5121
+160|3e0f1fc|1|add 50M,min_len n/64 uncached|43.7972
+160|3e0f1fc|1|2x2 10M scan|81.8282
+160|3e0f1fc|1|2x2 10M uncached|71.0011
+160|3e0f1fc|1|64x64 2k scan|73.0041
+160|3e0f1fc|1|64x64 2k unindexed|73.5588
+160|3e0f1fc|1|64x64 2k uncached|73.6364
+160|3e0f1fc|1|Box 2M scan|120.2718
+160|3e0f1fc|1|Box 2M unindexed|192.4250
+160|8d987df|1|add 10k,min_len100 scan|0.3101
+160|8d987df|1|add 10k,min_len100 unindexed|0.4874
+160|8d987df|1|add 10k,min_len100 uncached|0.4432
+160|8d987df|1|add 100k scan|3.7942
+160|8d987df|1|add 100k unindexed|11.2311
+160|8d987df|1|add 100k uncached|6.7644
+160|8d987df|1|add 1M scan|9.1041
+160|8d987df|1|add 1M unindexed|30.9612
+160|8d987df|1|add 1M uncached|11.2697
+160|8d987df|1|add 50M scan|101.9873
+160|8d987df|1|add 50M unindexed|393.0872
+160|8d987df|1|add 50M uncached|79.2318
+160|8d987df|1|add 50M,min_len n/64 scan|75.9335
+160|8d987df|1|add 50M,min_len n/64 unindexed|275.9564
+160|8d987df|1|add 50M,min_len n/64 uncached|44.3756
+160|8d987df|1|2x2 10M scan|81.4632
+160|8d987df|1|2x2 10M uncached|70.8013
+160|8d987df|1|64x64 2k scan|11.0229
+160|8d987df|1|64x64 2k unindexed|10.8211
+160|8d987df|1|64x64 2k uncached|11.5340
+160|8d987df|1|Box 2M scan|56.0043
+160|8d987df|1|Box 2M unindexed|112.0552
+14|3e0f1fc|1|add 10k,min_len100 scan|0.0598
+14|3e0f1fc|1|add 10k,min_len100 unindexed|0.1114
+14|3e0f1fc|1|add 10k,min_len100 uncached|0.0351
+14|3e0f1fc|1|add 100k scan|0.4411
+14|3e0f1fc|1|add 100k unindexed|0.7963
+14|3e0f1fc|1|add 100k uncached|0.1603
+14|3e0f1fc|1|add 1M scan|1.7924
+14|3e0f1fc|1|add 1M unindexed|5.2350
+14|3e0f1fc|1|add 1M uncached|0.2865
+14|3e0f1fc|1|add 50M scan|74.6244
+14|3e0f1fc|1|add 50M unindexed|288.9634
+14|3e0f1fc|1|add 50M uncached|43.9743
+14|3e0f1fc|1|add 50M,min_len n/64 scan|73.0367
+14|3e0f1fc|1|add 50M,min_len n/64 unindexed|283.6652
+14|3e0f1fc|1|add 50M,min_len n/64 uncached|43.7994
+14|3e0f1fc|1|2x2 10M scan|60.6476
+14|3e0f1fc|1|2x2 10M uncached|36.2170
+14|3e0f1fc|1|64x64 2k scan|39.7178
+14|3e0f1fc|1|64x64 2k unindexed|38.2805
+14|3e0f1fc|1|64x64 2k uncached|37.4352
+14|3e0f1fc|1|Box 2M scan|74.4974
+14|3e0f1fc|1|Box 2M unindexed|79.4485
+14|8d987df|1|add 10k,min_len100 scan|0.0398
+14|8d987df|1|add 10k,min_len100 unindexed|0.0882
+14|8d987df|1|add 10k,min_len100 uncached|0.0360
+14|8d987df|1|add 100k scan|0.4053
+14|8d987df|1|add 100k unindexed|0.7847
+14|8d987df|1|add 100k uncached|0.1636
+14|8d987df|1|add 1M scan|1.7472
+14|8d987df|1|add 1M unindexed|5.2020
+14|8d987df|1|add 1M uncached|0.2939
+14|8d987df|1|add 50M scan|73.9708
+14|8d987df|1|add 50M unindexed|287.8897
+14|8d987df|1|add 50M uncached|43.8022
+14|8d987df|1|add 50M,min_len n/64 scan|72.9931
+14|8d987df|1|add 50M,min_len n/64 unindexed|285.3853
+14|8d987df|1|add 50M,min_len n/64 uncached|43.1521
+14|8d987df|1|2x2 10M scan|60.6895
+14|8d987df|1|2x2 10M uncached|36.1754
+14|8d987df|1|64x64 2k scan|10.8666
+14|8d987df|1|64x64 2k unindexed|10.7476
+14|8d987df|1|64x64 2k uncached|10.5864
+14|8d987df|1|Box 2M scan|55.9546
+14|8d987df|1|Box 2M unindexed|66.4244
+80|8d987df|2|add 10k,min_len100 scan|0.1774
+80|8d987df|2|add 10k,min_len100 unindexed|0.3190
+80|8d987df|2|add 10k,min_len100 uncached|0.1886
+80|8d987df|2|add 100k scan|2.2471
+80|8d987df|2|add 100k unindexed|6.3264
+80|8d987df|2|add 100k uncached|3.1385
+80|8d987df|2|add 1M scan|4.9887
+80|8d987df|2|add 1M unindexed|15.0621
+80|8d987df|2|add 1M uncached|4.5887
+80|8d987df|2|add 50M scan|89.0099
+80|8d987df|2|add 50M unindexed|322.8403
+80|8d987df|2|add 50M uncached|55.9443
+80|8d987df|2|add 50M,min_len n/64 scan|74.1404
+80|8d987df|2|add 50M,min_len n/64 unindexed|282.4704
+80|8d987df|2|add 50M,min_len n/64 uncached|43.1986
+80|8d987df|2|2x2 10M scan|69.0565
+80|8d987df|2|2x2 10M uncached|48.5380
+80|8d987df|2|64x64 2k scan|8.0055
+80|8d987df|2|64x64 2k unindexed|8.7237
+80|8d987df|2|64x64 2k uncached|8.3917
+80|8d987df|2|Box 2M scan|46.5865
+80|8d987df|2|Box 2M unindexed|90.1738
+80|3e0f1fc|2|add 10k,min_len100 scan|0.4156
+80|3e0f1fc|2|add 10k,min_len100 unindexed|0.6667
+80|3e0f1fc|2|add 10k,min_len100 uncached|0.1826
+80|3e0f1fc|2|add 100k scan|1.8267
+80|3e0f1fc|2|add 100k unindexed|5.7202
+80|3e0f1fc|2|add 100k uncached|3.0666
+80|3e0f1fc|2|add 1M scan|5.0840
+80|3e0f1fc|2|add 1M unindexed|15.2095
+80|3e0f1fc|2|add 1M uncached|4.4190
+80|3e0f1fc|2|add 50M scan|86.0599
+80|3e0f1fc|2|add 50M unindexed|326.3589
+80|3e0f1fc|2|add 50M uncached|58.3062
+80|3e0f1fc|2|add 50M,min_len n/64 scan|77.2196
+80|3e0f1fc|2|add 50M,min_len n/64 unindexed|280.2253
+80|3e0f1fc|2|add 50M,min_len n/64 uncached|45.0724
+80|3e0f1fc|2|2x2 10M scan|71.3459
+80|3e0f1fc|2|2x2 10M uncached|45.5060
+80|3e0f1fc|2|64x64 2k scan|71.7861
+80|3e0f1fc|2|64x64 2k unindexed|72.4341
+80|3e0f1fc|2|64x64 2k uncached|72.0041
+80|3e0f1fc|2|Box 2M scan|91.7870
+80|3e0f1fc|2|Box 2M unindexed|131.2365
+160|8d987df|2|add 10k,min_len100 scan|0.3418
+160|8d987df|2|add 10k,min_len100 unindexed|0.4257
+160|8d987df|2|add 10k,min_len100 uncached|0.4155
+160|8d987df|2|add 100k scan|3.8422
+160|8d987df|2|add 100k unindexed|11.2969
+160|8d987df|2|add 100k uncached|6.7899
+160|8d987df|2|add 1M scan|9.3502
+160|8d987df|2|add 1M unindexed|31.3340
+160|8d987df|2|add 1M uncached|11.3776
+160|8d987df|2|add 50M scan|102.2593
+160|8d987df|2|add 50M unindexed|382.4854
+160|8d987df|2|add 50M uncached|78.2568
+160|8d987df|2|add 50M,min_len n/64 scan|74.6721
+160|8d987df|2|add 50M,min_len n/64 unindexed|276.9029
+160|8d987df|2|add 50M,min_len n/64 uncached|44.2344
+160|8d987df|2|2x2 10M scan|84.7656
+160|8d987df|2|2x2 10M uncached|74.1115
+160|8d987df|2|64x64 2k scan|11.3118
+160|8d987df|2|64x64 2k unindexed|12.1788
+160|8d987df|2|64x64 2k uncached|11.7948
+160|8d987df|2|Box 2M scan|56.6927
+160|8d987df|2|Box 2M unindexed|114.9292
+160|3e0f1fc|2|add 10k,min_len100 scan|0.6498
+160|3e0f1fc|2|add 10k,min_len100 unindexed|0.8698
+160|3e0f1fc|2|add 10k,min_len100 uncached|0.4243
+160|3e0f1fc|2|add 100k scan|3.7681
+160|3e0f1fc|2|add 100k unindexed|11.0635
+160|3e0f1fc|2|add 100k uncached|6.7564
+160|3e0f1fc|2|add 1M scan|9.4898
+160|3e0f1fc|2|add 1M unindexed|30.7010
+160|3e0f1fc|2|add 1M uncached|11.4743
+160|3e0f1fc|2|add 50M scan|95.9905
+160|3e0f1fc|2|add 50M unindexed|385.5543
+160|3e0f1fc|2|add 50M uncached|77.2605
+160|3e0f1fc|2|add 50M,min_len n/64 scan|76.9649
+160|3e0f1fc|2|add 50M,min_len n/64 unindexed|283.4620
+160|3e0f1fc|2|add 50M,min_len n/64 uncached|42.9513
+160|3e0f1fc|2|2x2 10M scan|81.9224
+160|3e0f1fc|2|2x2 10M uncached|74.7293
+160|3e0f1fc|2|64x64 2k scan|73.1551
+160|3e0f1fc|2|64x64 2k unindexed|73.9335
+160|3e0f1fc|2|64x64 2k uncached|73.7487
+160|3e0f1fc|2|Box 2M scan|121.9328
+160|3e0f1fc|2|Box 2M unindexed|192.4717
+14|8d987df|2|add 10k,min_len100 scan|0.0387
+14|8d987df|2|add 10k,min_len100 unindexed|0.0876
+14|8d987df|2|add 10k,min_len100 uncached|0.0352
+14|8d987df|2|add 100k scan|0.4284
+14|8d987df|2|add 100k unindexed|0.7822
+14|8d987df|2|add 100k uncached|0.1636
+14|8d987df|2|add 1M scan|1.7669
+14|8d987df|2|add 1M unindexed|5.1508
+14|8d987df|2|add 1M uncached|0.2856
+14|8d987df|2|add 50M scan|73.5097
+14|8d987df|2|add 50M unindexed|290.2152
+14|8d987df|2|add 50M uncached|44.1040
+14|8d987df|2|add 50M,min_len n/64 scan|73.8718
+14|8d987df|2|add 50M,min_len n/64 unindexed|285.6422
+14|8d987df|2|add 50M,min_len n/64 uncached|43.2457
+14|8d987df|2|2x2 10M scan|60.6113
+14|8d987df|2|2x2 10M uncached|36.3767
+14|8d987df|2|64x64 2k scan|10.9389
+14|8d987df|2|64x64 2k unindexed|10.8670
+14|8d987df|2|64x64 2k uncached|10.4337
+14|8d987df|2|Box 2M scan|56.3767
+14|8d987df|2|Box 2M unindexed|67.4350
+14|3e0f1fc|2|add 10k,min_len100 scan|0.0605
+14|3e0f1fc|2|add 10k,min_len100 unindexed|0.1129
+14|3e0f1fc|2|add 10k,min_len100 uncached|0.0349
+14|3e0f1fc|2|add 100k scan|0.4461
+14|3e0f1fc|2|add 100k unindexed|0.7980
+14|3e0f1fc|2|add 100k uncached|0.1523
+14|3e0f1fc|2|add 1M scan|1.7352
+14|3e0f1fc|2|add 1M unindexed|5.1836
+14|3e0f1fc|2|add 1M uncached|0.2885
+14|3e0f1fc|2|add 50M scan|74.0510
+14|3e0f1fc|2|add 50M unindexed|287.4533
+14|3e0f1fc|2|add 50M uncached|41.0913
+14|3e0f1fc|2|add 50M,min_len n/64 scan|69.6112
+14|3e0f1fc|2|add 50M,min_len n/64 unindexed|285.0237
+14|3e0f1fc|2|add 50M,min_len n/64 uncached|44.3372
+14|3e0f1fc|2|2x2 10M scan|60.6943
+14|3e0f1fc|2|2x2 10M uncached|36.4294
+14|3e0f1fc|2|64x64 2k scan|39.5288
+14|3e0f1fc|2|64x64 2k unindexed|39.4500
+14|3e0f1fc|2|64x64 2k uncached|40.3464
+14|3e0f1fc|2|Box 2M scan|74.9968
+14|3e0f1fc|2|Box 2M unindexed|75.1474
+40|8d987df|2|add 10k,min_len100 scan|0.0673
+40|8d987df|2|add 10k,min_len100 unindexed|0.1212
+40|8d987df|2|add 10k,min_len100 uncached|0.0678
+40|8d987df|2|add 100k scan|0.8550
+40|8d987df|2|add 100k unindexed|2.2364
+40|8d987df|2|add 100k uncached|0.7539
+40|8d987df|2|add 1M scan|2.4153
+40|8d987df|2|add 1M unindexed|7.1853
+40|8d987df|2|add 1M uncached|1.1129
+40|8d987df|2|add 50M scan|62.0693
+40|8d987df|2|add 50M unindexed|262.6833
+40|8d987df|2|add 50M uncached|36.7578
+40|8d987df|2|add 50M,min_len n/64 scan|59.6441
+40|8d987df|2|add 50M,min_len n/64 unindexed|259.2093
+40|8d987df|2|add 50M,min_len n/64 uncached|34.6276
+40|8d987df|2|2x2 10M scan|51.0436
+40|8d987df|2|2x2 10M uncached|31.4818
+40|8d987df|2|64x64 2k scan|7.4824
+40|8d987df|2|64x64 2k unindexed|8.0891
+40|8d987df|2|64x64 2k uncached|7.5451
+40|8d987df|2|Box 2M scan|40.6242
+40|8d987df|2|Box 2M unindexed|58.7144
+40|3e0f1fc|2|add 10k,min_len100 scan|0.1538
+40|3e0f1fc|2|add 10k,min_len100 unindexed|0.1904
+40|3e0f1fc|2|add 10k,min_len100 uncached|0.0671
+40|3e0f1fc|2|add 100k scan|0.8945
+40|3e0f1fc|2|add 100k unindexed|2.2681
+40|3e0f1fc|2|add 100k uncached|0.7660
+40|3e0f1fc|2|add 1M scan|2.3189
+40|3e0f1fc|2|add 1M unindexed|7.2462
+40|3e0f1fc|2|add 1M uncached|1.1050
+40|3e0f1fc|2|add 50M scan|63.3277
+40|3e0f1fc|2|add 50M unindexed|261.4444
+40|3e0f1fc|2|add 50M uncached|36.6912
+40|3e0f1fc|2|add 50M,min_len n/64 scan|58.9876
+40|3e0f1fc|2|add 50M,min_len n/64 unindexed|263.8686
+40|3e0f1fc|2|add 50M,min_len n/64 uncached|34.5145
+40|3e0f1fc|2|2x2 10M scan|51.8667
+40|3e0f1fc|2|2x2 10M uncached|32.2324
+40|3e0f1fc|2|64x64 2k scan|64.5667
+40|3e0f1fc|2|64x64 2k unindexed|64.6887
+40|3e0f1fc|2|64x64 2k uncached|64.8210
+40|3e0f1fc|2|Box 2M scan|69.4841
+40|3e0f1fc|2|Box 2M unindexed|83.9395
+160|3e0f1fc|3|add 10k,min_len100 scan|0.6615
+160|3e0f1fc|3|add 10k,min_len100 unindexed|0.8102
+160|3e0f1fc|3|add 10k,min_len100 uncached|0.4143
+160|3e0f1fc|3|add 100k scan|3.7783
+160|3e0f1fc|3|add 100k unindexed|10.9720
+160|3e0f1fc|3|add 100k uncached|6.7101
+160|3e0f1fc|3|add 1M scan|9.5624
+160|3e0f1fc|3|add 1M unindexed|31.1854
+160|3e0f1fc|3|add 1M uncached|11.6172
+160|3e0f1fc|3|add 50M scan|102.9004
+160|3e0f1fc|3|add 50M unindexed|384.0945
+160|3e0f1fc|3|add 50M uncached|77.3254
+160|3e0f1fc|3|add 50M,min_len n/64 scan|78.6277
+160|3e0f1fc|3|add 50M,min_len n/64 unindexed|280.1625
+160|3e0f1fc|3|add 50M,min_len n/64 uncached|43.5082
+160|3e0f1fc|3|2x2 10M scan|86.6054
+160|3e0f1fc|3|2x2 10M uncached|67.2095
+160|3e0f1fc|3|64x64 2k scan|73.6732
+160|3e0f1fc|3|64x64 2k unindexed|74.6496
+160|3e0f1fc|3|64x64 2k uncached|74.4649
+160|3e0f1fc|3|Box 2M scan|123.2883
+160|3e0f1fc|3|Box 2M unindexed|190.4269
+160|8d987df|3|add 10k,min_len100 scan|0.3313
+160|8d987df|3|add 10k,min_len100 unindexed|0.4587
+160|8d987df|3|add 10k,min_len100 uncached|0.4054
+160|8d987df|3|add 100k scan|3.8293
+160|8d987df|3|add 100k unindexed|11.1231
+160|8d987df|3|add 100k uncached|6.9083
+160|8d987df|3|add 1M scan|9.3054
+160|8d987df|3|add 1M unindexed|30.7821
+160|8d987df|3|add 1M uncached|11.4722
+160|8d987df|3|add 50M scan|102.4645
+160|8d987df|3|add 50M unindexed|387.2129
+160|8d987df|3|add 50M uncached|77.7960
+160|8d987df|3|add 50M,min_len n/64 scan|74.5379
+160|8d987df|3|add 50M,min_len n/64 unindexed|275.4454
+160|8d987df|3|add 50M,min_len n/64 uncached|41.9429
+160|8d987df|3|2x2 10M scan|82.0771
+160|8d987df|3|2x2 10M uncached|65.8613
+160|8d987df|3|64x64 2k scan|10.9820
+160|8d987df|3|64x64 2k unindexed|11.9252
+160|8d987df|3|64x64 2k uncached|11.6350
+160|8d987df|3|Box 2M scan|55.7029
+160|8d987df|3|Box 2M unindexed|113.2949
+14|3e0f1fc|3|add 10k,min_len100 scan|0.0597
+14|3e0f1fc|3|add 10k,min_len100 unindexed|0.1111
+14|3e0f1fc|3|add 10k,min_len100 uncached|0.0346
+14|3e0f1fc|3|add 100k scan|0.4439
+14|3e0f1fc|3|add 100k unindexed|0.7938
+14|3e0f1fc|3|add 100k uncached|0.1527
+14|3e0f1fc|3|add 1M scan|1.8029
+14|3e0f1fc|3|add 1M unindexed|5.1782
+14|3e0f1fc|3|add 1M uncached|0.2867
+14|3e0f1fc|3|add 50M scan|73.6939
+14|3e0f1fc|3|add 50M unindexed|292.4312
+14|3e0f1fc|3|add 50M uncached|44.4786
+14|3e0f1fc|3|add 50M,min_len n/64 scan|73.1599
+14|3e0f1fc|3|add 50M,min_len n/64 unindexed|283.2620
+14|3e0f1fc|3|add 50M,min_len n/64 uncached|43.3582
+14|3e0f1fc|3|2x2 10M scan|60.6188
+14|3e0f1fc|3|2x2 10M uncached|36.1870
+14|3e0f1fc|3|64x64 2k scan|39.5840
+14|3e0f1fc|3|64x64 2k unindexed|40.7474
+14|3e0f1fc|3|64x64 2k uncached|39.4663
+14|3e0f1fc|3|Box 2M scan|74.8581
+14|3e0f1fc|3|Box 2M unindexed|75.2622
+14|8d987df|3|add 10k,min_len100 scan|0.0383
+14|8d987df|3|add 10k,min_len100 unindexed|0.0883
+14|8d987df|3|add 10k,min_len100 uncached|0.0351
+14|8d987df|3|add 100k scan|0.3956
+14|8d987df|3|add 100k unindexed|0.7511
+14|8d987df|3|add 100k uncached|0.1529
+14|8d987df|3|add 1M scan|1.7564
+14|8d987df|3|add 1M unindexed|5.1715
+14|8d987df|3|add 1M uncached|0.2946
+14|8d987df|3|add 50M scan|73.7070
+14|8d987df|3|add 50M unindexed|289.8749
+14|8d987df|3|add 50M uncached|44.2001
+14|8d987df|3|add 50M,min_len n/64 scan|73.4709
+14|8d987df|3|add 50M,min_len n/64 unindexed|284.2658
+14|8d987df|3|add 50M,min_len n/64 uncached|43.0519
+14|8d987df|3|2x2 10M scan|60.7143
+14|8d987df|3|2x2 10M uncached|36.3026
+14|8d987df|3|64x64 2k scan|11.0012
+14|8d987df|3|64x64 2k unindexed|11.0317
+14|8d987df|3|64x64 2k uncached|10.3488
+14|8d987df|3|Box 2M scan|55.9799
+14|8d987df|3|Box 2M unindexed|66.2099
+40|3e0f1fc|3|add 10k,min_len100 scan|0.1521
+40|3e0f1fc|3|add 10k,min_len100 unindexed|0.2055
+40|3e0f1fc|3|add 10k,min_len100 uncached|0.0668
+40|3e0f1fc|3|add 100k scan|0.9013
+40|3e0f1fc|3|add 100k unindexed|2.2635
+40|3e0f1fc|3|add 100k uncached|0.7533
+40|3e0f1fc|3|add 1M scan|2.3840
+40|3e0f1fc|3|add 1M unindexed|7.0891
+40|3e0f1fc|3|add 1M uncached|1.0990
+40|3e0f1fc|3|add 50M scan|62.6325
+40|3e0f1fc|3|add 50M unindexed|261.1146
+40|3e0f1fc|3|add 50M uncached|36.0436
+40|3e0f1fc|3|add 50M,min_len n/64 scan|59.6101
+40|3e0f1fc|3|add 50M,min_len n/64 unindexed|260.8973
+40|3e0f1fc|3|add 50M,min_len n/64 uncached|34.5017
+40|3e0f1fc|3|2x2 10M scan|51.7530
+40|3e0f1fc|3|2x2 10M uncached|32.2811
+40|3e0f1fc|3|64x64 2k scan|64.8991
+40|3e0f1fc|3|64x64 2k unindexed|64.9929
+40|3e0f1fc|3|64x64 2k uncached|65.0948
+40|3e0f1fc|3|Box 2M scan|69.6651
+40|3e0f1fc|3|Box 2M unindexed|85.2254
+40|8d987df|3|add 10k,min_len100 scan|0.0670
+40|8d987df|3|add 10k,min_len100 unindexed|0.1130
+40|8d987df|3|add 10k,min_len100 uncached|0.0671
+40|8d987df|3|add 100k scan|0.8268
+40|8d987df|3|add 100k unindexed|2.1743
+40|8d987df|3|add 100k uncached|0.7541
+40|8d987df|3|add 1M scan|2.3348
+40|8d987df|3|add 1M unindexed|7.3905
+40|8d987df|3|add 1M uncached|1.0649
+40|8d987df|3|add 50M scan|62.9499
+40|8d987df|3|add 50M unindexed|263.2015
+40|8d987df|3|add 50M uncached|36.2419
+40|8d987df|3|add 50M,min_len n/64 scan|59.8400
+40|8d987df|3|add 50M,min_len n/64 unindexed|258.7972
+40|8d987df|3|add 50M,min_len n/64 uncached|34.4394
+40|8d987df|3|2x2 10M scan|50.9030
+40|8d987df|3|2x2 10M uncached|31.5026
+40|8d987df|3|64x64 2k scan|7.4323
+40|8d987df|3|64x64 2k unindexed|8.0332
+40|8d987df|3|64x64 2k uncached|7.5266
+40|8d987df|3|Box 2M scan|40.4588
+40|8d987df|3|Box 2M unindexed|59.3649
+80|3e0f1fc|3|add 10k,min_len100 scan|0.4456
+80|3e0f1fc|3|add 10k,min_len100 unindexed|0.7278
+80|3e0f1fc|3|add 10k,min_len100 uncached|0.1889
+80|3e0f1fc|3|add 100k scan|2.0025
+80|3e0f1fc|3|add 100k unindexed|5.5478
+80|3e0f1fc|3|add 100k uncached|3.1484
+80|3e0f1fc|3|add 1M scan|5.0402
+80|3e0f1fc|3|add 1M unindexed|14.6299
+80|3e0f1fc|3|add 1M uncached|4.1826
+80|3e0f1fc|3|add 50M scan|86.2166
+80|3e0f1fc|3|add 50M unindexed|319.6556
+80|3e0f1fc|3|add 50M uncached|54.8685
+80|3e0f1fc|3|add 50M,min_len n/64 scan|78.9587
+80|3e0f1fc|3|add 50M,min_len n/64 unindexed|278.4887
+80|3e0f1fc|3|add 50M,min_len n/64 uncached|45.6040
+80|3e0f1fc|3|2x2 10M scan|68.9665
+80|3e0f1fc|3|2x2 10M uncached|47.7379
+80|3e0f1fc|3|64x64 2k scan|71.2200
+80|3e0f1fc|3|64x64 2k unindexed|71.7650
+80|3e0f1fc|3|64x64 2k uncached|71.5346
+80|3e0f1fc|3|Box 2M scan|91.8019
+80|3e0f1fc|3|Box 2M unindexed|131.0910
+80|8d987df|3|add 10k,min_len100 scan|0.1704
+80|8d987df|3|add 10k,min_len100 unindexed|0.3145
+80|8d987df|3|add 10k,min_len100 uncached|0.1860
+80|8d987df|3|add 100k scan|2.2589
+80|8d987df|3|add 100k unindexed|5.5842
+80|8d987df|3|add 100k uncached|3.1249
+80|8d987df|3|add 1M scan|4.9766
+80|8d987df|3|add 1M unindexed|14.8901
+80|8d987df|3|add 1M uncached|4.3489
+80|8d987df|3|add 50M scan|87.5709
+80|8d987df|3|add 50M unindexed|326.9194
+80|8d987df|3|add 50M uncached|55.1044
+80|8d987df|3|add 50M,min_len n/64 scan|75.6302
+80|8d987df|3|add 50M,min_len n/64 unindexed|280.2279
+80|8d987df|3|add 50M,min_len n/64 uncached|43.8001
+80|8d987df|3|2x2 10M scan|68.6884
+80|8d987df|3|2x2 10M uncached|47.5774
+80|8d987df|3|64x64 2k scan|7.8323
+80|8d987df|3|64x64 2k unindexed|8.6239
+80|8d987df|3|64x64 2k uncached|8.2717
+80|8d987df|3|Box 2M scan|46.2975
+80|8d987df|3|Box 2M unindexed|87.7944
+14|8d987df|4|add 10k,min_len100 scan|0.0389
+14|8d987df|4|add 10k,min_len100 unindexed|0.0888
+14|8d987df|4|add 10k,min_len100 uncached|0.0351
+14|8d987df|4|add 100k scan|0.3976
+14|8d987df|4|add 100k unindexed|0.7478
+14|8d987df|4|add 100k uncached|0.1551
+14|8d987df|4|add 1M scan|1.7457
+14|8d987df|4|add 1M unindexed|5.1275
+14|8d987df|4|add 1M uncached|0.2915
+14|8d987df|4|add 50M scan|74.8093
+14|8d987df|4|add 50M unindexed|293.7041
+14|8d987df|4|add 50M uncached|45.2059
+14|8d987df|4|add 50M,min_len n/64 scan|73.7430
+14|8d987df|4|add 50M,min_len n/64 unindexed|283.1537
+14|8d987df|4|add 50M,min_len n/64 uncached|43.3763
+14|8d987df|4|2x2 10M scan|60.0105
+14|8d987df|4|2x2 10M uncached|35.9428
+14|8d987df|4|64x64 2k scan|10.7953
+14|8d987df|4|64x64 2k unindexed|11.0137
+14|8d987df|4|64x64 2k uncached|10.2847
+14|8d987df|4|Box 2M scan|54.5961
+14|8d987df|4|Box 2M unindexed|67.3972
+14|3e0f1fc|4|add 10k,min_len100 scan|0.0597
+14|3e0f1fc|4|add 10k,min_len100 unindexed|0.1116
+14|3e0f1fc|4|add 10k,min_len100 uncached|0.0346
+14|3e0f1fc|4|add 100k scan|0.4397
+14|3e0f1fc|4|add 100k unindexed|0.7879
+14|3e0f1fc|4|add 100k uncached|0.1581
+14|3e0f1fc|4|add 1M scan|1.7827
+14|3e0f1fc|4|add 1M unindexed|5.1623
+14|3e0f1fc|4|add 1M uncached|0.2866
+14|3e0f1fc|4|add 50M scan|73.6571
+14|3e0f1fc|4|add 50M unindexed|291.3740
+14|3e0f1fc|4|add 50M uncached|44.4039
+14|3e0f1fc|4|add 50M,min_len n/64 scan|72.4322
+14|3e0f1fc|4|add 50M,min_len n/64 unindexed|280.9104
+14|3e0f1fc|4|add 50M,min_len n/64 uncached|42.5269
+14|3e0f1fc|4|2x2 10M scan|60.3903
+14|3e0f1fc|4|2x2 10M uncached|35.8770
+14|3e0f1fc|4|64x64 2k scan|39.8282
+14|3e0f1fc|4|64x64 2k unindexed|38.1944
+14|3e0f1fc|4|64x64 2k uncached|38.7463
+14|3e0f1fc|4|Box 2M scan|74.8697
+14|3e0f1fc|4|Box 2M unindexed|74.8735
+40|8d987df|4|add 10k,min_len100 scan|0.0692
+40|8d987df|4|add 10k,min_len100 unindexed|0.1218
+40|8d987df|4|add 10k,min_len100 uncached|0.0683
+40|8d987df|4|add 100k scan|0.8839
+40|8d987df|4|add 100k unindexed|2.2498
+40|8d987df|4|add 100k uncached|0.7586
+40|8d987df|4|add 1M scan|2.3770
+40|8d987df|4|add 1M unindexed|7.3578
+40|8d987df|4|add 1M uncached|1.1612
+40|8d987df|4|add 50M scan|62.9891
+40|8d987df|4|add 50M unindexed|262.3844
+40|8d987df|4|add 50M uncached|36.0775
+40|8d987df|4|add 50M,min_len n/64 scan|58.8965
+40|8d987df|4|add 50M,min_len n/64 unindexed|260.6897
+40|8d987df|4|add 50M,min_len n/64 uncached|34.5688
+40|8d987df|4|2x2 10M scan|51.4255
+40|8d987df|4|2x2 10M uncached|31.8601
+40|8d987df|4|64x64 2k scan|7.4378
+40|8d987df|4|64x64 2k unindexed|8.1079
+40|8d987df|4|64x64 2k uncached|7.4782
+40|8d987df|4|Box 2M scan|40.7731
+40|8d987df|4|Box 2M unindexed|59.2750
+40|3e0f1fc|4|add 10k,min_len100 scan|0.1572
+40|3e0f1fc|4|add 10k,min_len100 unindexed|0.2141
+40|3e0f1fc|4|add 10k,min_len100 uncached|0.0670
+40|3e0f1fc|4|add 100k scan|0.9284
+40|3e0f1fc|4|add 100k unindexed|2.3007
+40|3e0f1fc|4|add 100k uncached|0.7803
+40|3e0f1fc|4|add 1M scan|2.3245
+40|3e0f1fc|4|add 1M unindexed|7.2399
+40|3e0f1fc|4|add 1M uncached|1.1318
+40|3e0f1fc|4|add 50M scan|62.0782
+40|3e0f1fc|4|add 50M unindexed|265.1176
+40|3e0f1fc|4|add 50M uncached|36.5932
+40|3e0f1fc|4|add 50M,min_len n/64 scan|59.3730
+40|3e0f1fc|4|add 50M,min_len n/64 unindexed|259.2068
+40|3e0f1fc|4|add 50M,min_len n/64 uncached|33.9908
+40|3e0f1fc|4|2x2 10M scan|52.0432
+40|3e0f1fc|4|2x2 10M uncached|31.5319
+40|3e0f1fc|4|64x64 2k scan|65.0281
+40|3e0f1fc|4|64x64 2k unindexed|65.1169
+40|3e0f1fc|4|64x64 2k uncached|65.4658
+40|3e0f1fc|4|Box 2M scan|69.4974
+40|3e0f1fc|4|Box 2M unindexed|84.5828
+80|8d987df|4|add 10k,min_len100 scan|0.1741
+80|8d987df|4|add 10k,min_len100 unindexed|0.2837
+80|8d987df|4|add 10k,min_len100 uncached|0.1921
+80|8d987df|4|add 100k scan|2.3024
+80|8d987df|4|add 100k unindexed|6.0223
+80|8d987df|4|add 100k uncached|3.2619
+80|8d987df|4|add 1M scan|5.0819
+80|8d987df|4|add 1M unindexed|14.4360
+80|8d987df|4|add 1M uncached|4.6917
+80|8d987df|4|add 50M scan|84.3239
+80|8d987df|4|add 50M unindexed|324.2344
+80|8d987df|4|add 50M uncached|55.9450
+80|8d987df|4|add 50M,min_len n/64 scan|77.3410
+80|8d987df|4|add 50M,min_len n/64 unindexed|277.3409
+80|8d987df|4|add 50M,min_len n/64 uncached|44.5384
+80|8d987df|4|2x2 10M scan|72.8772
+80|8d987df|4|2x2 10M uncached|48.6023
+80|8d987df|4|64x64 2k scan|7.9370
+80|8d987df|4|64x64 2k unindexed|8.6153
+80|8d987df|4|64x64 2k uncached|8.2776
+80|8d987df|4|Box 2M scan|45.6933
+80|8d987df|4|Box 2M unindexed|89.8394
+80|3e0f1fc|4|add 10k,min_len100 scan|0.4050
+80|3e0f1fc|4|add 10k,min_len100 unindexed|0.6499
+80|3e0f1fc|4|add 10k,min_len100 uncached|0.1729
+80|3e0f1fc|4|add 100k scan|2.3029
+80|3e0f1fc|4|add 100k unindexed|6.3636
+80|3e0f1fc|4|add 100k uncached|3.1243
+80|3e0f1fc|4|add 1M scan|5.1200
+80|3e0f1fc|4|add 1M unindexed|14.9166
+80|3e0f1fc|4|add 1M uncached|4.4184
+80|3e0f1fc|4|add 50M scan|86.0144
+80|3e0f1fc|4|add 50M unindexed|319.4809
+80|3e0f1fc|4|add 50M uncached|55.9953
+80|3e0f1fc|4|add 50M,min_len n/64 scan|77.4513
+80|3e0f1fc|4|add 50M,min_len n/64 unindexed|279.8126
+80|3e0f1fc|4|add 50M,min_len n/64 uncached|44.5897
+80|3e0f1fc|4|2x2 10M scan|70.8701
+80|3e0f1fc|4|2x2 10M uncached|47.3788
+80|3e0f1fc|4|64x64 2k scan|71.5878
+80|3e0f1fc|4|64x64 2k unindexed|72.1517
+80|3e0f1fc|4|64x64 2k uncached|71.7406
+80|3e0f1fc|4|Box 2M scan|91.5788
+80|3e0f1fc|4|Box 2M unindexed|130.7611
+160|8d987df|4|add 10k,min_len100 scan|0.3364
+160|8d987df|4|add 10k,min_len100 unindexed|0.4723
+160|8d987df|4|add 10k,min_len100 uncached|0.3970
+160|8d987df|4|add 100k scan|3.8949
+160|8d987df|4|add 100k unindexed|11.3320
+160|8d987df|4|add 100k uncached|7.3589
+160|8d987df|4|add 1M scan|9.6648
+160|8d987df|4|add 1M unindexed|31.8106
+160|8d987df|4|add 1M uncached|12.1488
+160|8d987df|4|add 50M scan|101.4404
+160|8d987df|4|add 50M unindexed|381.8625
+160|8d987df|4|add 50M uncached|77.3480
+160|8d987df|4|add 50M,min_len n/64 scan|77.0271
+160|8d987df|4|add 50M,min_len n/64 unindexed|277.1263
+160|8d987df|4|add 50M,min_len n/64 uncached|43.7758
+160|8d987df|4|2x2 10M scan|86.4162
+160|8d987df|4|2x2 10M uncached|66.9067
+160|8d987df|4|64x64 2k scan|11.3082
+160|8d987df|4|64x64 2k unindexed|12.1276
+160|8d987df|4|64x64 2k uncached|11.6727
+160|8d987df|4|Box 2M scan|56.1624
+160|8d987df|4|Box 2M unindexed|109.2852
+160|3e0f1fc|4|add 10k,min_len100 scan|0.7178
+160|3e0f1fc|4|add 10k,min_len100 unindexed|0.9394
+160|3e0f1fc|4|add 10k,min_len100 uncached|0.4152
+160|3e0f1fc|4|add 100k scan|3.9802
+160|3e0f1fc|4|add 100k unindexed|11.2590
+160|3e0f1fc|4|add 100k uncached|6.8091
+160|3e0f1fc|4|add 1M scan|9.7155
+160|3e0f1fc|4|add 1M unindexed|30.8485
+160|3e0f1fc|4|add 1M uncached|11.7344
+160|3e0f1fc|4|add 50M scan|100.0518
+160|3e0f1fc|4|add 50M unindexed|390.6999
+160|3e0f1fc|4|add 50M uncached|75.9510
+160|3e0f1fc|4|add 50M,min_len n/64 scan|78.2606
+160|3e0f1fc|4|add 50M,min_len n/64 unindexed|280.1335
+160|3e0f1fc|4|add 50M,min_len n/64 uncached|43.7243
+160|3e0f1fc|4|2x2 10M scan|82.8550
+160|3e0f1fc|4|2x2 10M uncached|68.3572
+160|3e0f1fc|4|64x64 2k scan|72.8937
+160|3e0f1fc|4|64x64 2k unindexed|73.6236
+160|3e0f1fc|4|64x64 2k uncached|73.6676
+160|3e0f1fc|4|Box 2M scan|122.9323
+160|3e0f1fc|4|Box 2M unindexed|188.2985
+40|3e0f1fc|5|add 10k,min_len100 scan|0.1519
+40|3e0f1fc|5|add 10k,min_len100 unindexed|0.2070
+40|3e0f1fc|5|add 10k,min_len100 uncached|0.0657
+40|3e0f1fc|5|add 100k scan|0.9197
+40|3e0f1fc|5|add 100k unindexed|2.2696
+40|3e0f1fc|5|add 100k uncached|0.7574
+40|3e0f1fc|5|add 1M scan|2.3955
+40|3e0f1fc|5|add 1M unindexed|7.1983
+40|3e0f1fc|5|add 1M uncached|1.0570
+40|3e0f1fc|5|add 50M scan|61.4821
+40|3e0f1fc|5|add 50M unindexed|265.5348
+40|3e0f1fc|5|add 50M uncached|36.3370
+40|3e0f1fc|5|add 50M,min_len n/64 scan|60.2190
+40|3e0f1fc|5|add 50M,min_len n/64 unindexed|263.1527
+40|3e0f1fc|5|add 50M,min_len n/64 uncached|34.0855
+40|3e0f1fc|5|2x2 10M scan|51.2125
+40|3e0f1fc|5|2x2 10M uncached|31.6186
+40|3e0f1fc|5|64x64 2k scan|65.4854
+40|3e0f1fc|5|64x64 2k unindexed|65.4992
+40|3e0f1fc|5|64x64 2k uncached|65.7333
+40|3e0f1fc|5|Box 2M scan|69.5241
+40|3e0f1fc|5|Box 2M unindexed|83.3344
+40|8d987df|5|add 10k,min_len100 scan|0.0680
+40|8d987df|5|add 10k,min_len100 unindexed|0.1212
+40|8d987df|5|add 10k,min_len100 uncached|0.0686
+40|8d987df|5|add 100k scan|0.8522
+40|8d987df|5|add 100k unindexed|2.2442
+40|8d987df|5|add 100k uncached|0.7757
+40|8d987df|5|add 1M scan|2.3799
+40|8d987df|5|add 1M unindexed|7.2171
+40|8d987df|5|add 1M uncached|1.1540
+40|8d987df|5|add 50M scan|62.3445
+40|8d987df|5|add 50M unindexed|262.1083
+40|8d987df|5|add 50M uncached|36.5911
+40|8d987df|5|add 50M,min_len n/64 scan|59.5085
+40|8d987df|5|add 50M,min_len n/64 unindexed|259.5033
+40|8d987df|5|add 50M,min_len n/64 uncached|34.6248
+40|8d987df|5|2x2 10M scan|51.3704
+40|8d987df|5|2x2 10M uncached|31.7218
+40|8d987df|5|64x64 2k scan|7.4531
+40|8d987df|5|64x64 2k unindexed|8.0547
+40|8d987df|5|64x64 2k uncached|7.5239
+40|8d987df|5|Box 2M scan|42.2767
+40|8d987df|5|Box 2M unindexed|66.5677
+80|3e0f1fc|5|add 10k,min_len100 scan|0.4113
+80|3e0f1fc|5|add 10k,min_len100 unindexed|0.6559
+80|3e0f1fc|5|add 10k,min_len100 uncached|0.1942
+80|3e0f1fc|5|add 100k scan|2.2721
+80|3e0f1fc|5|add 100k unindexed|6.2561
+80|3e0f1fc|5|add 100k uncached|3.0901
+80|3e0f1fc|5|add 1M scan|5.1171
+80|3e0f1fc|5|add 1M unindexed|15.3318
+80|3e0f1fc|5|add 1M uncached|4.4916
+80|3e0f1fc|5|add 50M scan|83.0767
+80|3e0f1fc|5|add 50M unindexed|318.3725
+80|3e0f1fc|5|add 50M uncached|53.0205
+80|3e0f1fc|5|add 50M,min_len n/64 scan|81.2065
+80|3e0f1fc|5|add 50M,min_len n/64 unindexed|279.7482
+80|3e0f1fc|5|add 50M,min_len n/64 uncached|45.5983
+80|3e0f1fc|5|2x2 10M scan|71.6491
+80|3e0f1fc|5|2x2 10M uncached|47.8522
+80|3e0f1fc|5|64x64 2k scan|71.1237
+80|3e0f1fc|5|64x64 2k unindexed|71.8317
+80|3e0f1fc|5|64x64 2k uncached|71.4381
+80|3e0f1fc|5|Box 2M scan|91.6144
+80|3e0f1fc|5|Box 2M unindexed|131.9486
+80|8d987df|5|add 10k,min_len100 scan|0.1728
+80|8d987df|5|add 10k,min_len100 unindexed|0.3124
+80|8d987df|5|add 10k,min_len100 uncached|0.1540
+80|8d987df|5|add 100k scan|2.3832
+80|8d987df|5|add 100k unindexed|6.2286
+80|8d987df|5|add 100k uncached|3.2324
+80|8d987df|5|add 1M scan|5.1264
+80|8d987df|5|add 1M unindexed|15.4347
+80|8d987df|5|add 1M uncached|4.6031
+80|8d987df|5|add 50M scan|85.4726
+80|8d987df|5|add 50M unindexed|325.7093
+80|8d987df|5|add 50M uncached|55.6276
+80|8d987df|5|add 50M,min_len n/64 scan|76.9307
+80|8d987df|5|add 50M,min_len n/64 unindexed|278.6516
+80|8d987df|5|add 50M,min_len n/64 uncached|44.5773
+80|8d987df|5|2x2 10M scan|69.9662
+80|8d987df|5|2x2 10M uncached|47.2729
+80|8d987df|5|64x64 2k scan|7.8122
+80|8d987df|5|64x64 2k unindexed|8.6079
+80|8d987df|5|64x64 2k uncached|8.3637
+80|8d987df|5|Box 2M scan|45.8886
+80|8d987df|5|Box 2M unindexed|87.7440
+160|3e0f1fc|5|add 10k,min_len100 scan|0.7295
+160|3e0f1fc|5|add 10k,min_len100 unindexed|0.8602
+160|3e0f1fc|5|add 10k,min_len100 uncached|0.4134
+160|3e0f1fc|5|add 100k scan|3.7998
+160|3e0f1fc|5|add 100k unindexed|11.2245
+160|3e0f1fc|5|add 100k uncached|6.7781
+160|3e0f1fc|5|add 1M scan|9.4988
+160|3e0f1fc|5|add 1M unindexed|31.2361
+160|3e0f1fc|5|add 1M uncached|11.1492
+160|3e0f1fc|5|add 50M scan|97.4804
+160|3e0f1fc|5|add 50M unindexed|384.9132
+160|3e0f1fc|5|add 50M uncached|75.6157
+160|3e0f1fc|5|add 50M,min_len n/64 scan|73.0005
+160|3e0f1fc|5|add 50M,min_len n/64 unindexed|279.7511
+160|3e0f1fc|5|add 50M,min_len n/64 uncached|44.9912
+160|3e0f1fc|5|2x2 10M scan|86.9528
+160|3e0f1fc|5|2x2 10M uncached|73.7846
+160|3e0f1fc|5|64x64 2k scan|73.4375
+160|3e0f1fc|5|64x64 2k unindexed|74.1894
+160|3e0f1fc|5|64x64 2k uncached|73.8836
+160|3e0f1fc|5|Box 2M scan|121.1209
+160|3e0f1fc|5|Box 2M unindexed|193.8189
+160|8d987df|5|add 10k,min_len100 scan|0.3217
+160|8d987df|5|add 10k,min_len100 unindexed|0.4825
+160|8d987df|5|add 10k,min_len100 uncached|0.4429
+160|8d987df|5|add 100k scan|3.7765
+160|8d987df|5|add 100k unindexed|11.0550
+160|8d987df|5|add 100k uncached|6.7254
+160|8d987df|5|add 1M scan|9.2600
+160|8d987df|5|add 1M unindexed|31.3481
+160|8d987df|5|add 1M uncached|11.4835
+160|8d987df|5|add 50M scan|104.7968
+160|8d987df|5|add 50M unindexed|382.9695
+160|8d987df|5|add 50M uncached|75.1887
+160|8d987df|5|add 50M,min_len n/64 scan|75.5360
+160|8d987df|5|add 50M,min_len n/64 unindexed|281.9041
+160|8d987df|5|add 50M,min_len n/64 uncached|43.4318
+160|8d987df|5|2x2 10M scan|88.1051
+160|8d987df|5|2x2 10M uncached|70.9279
+160|8d987df|5|64x64 2k scan|11.1220
+160|8d987df|5|64x64 2k unindexed|11.2427
+160|8d987df|5|64x64 2k uncached|11.5948
+160|8d987df|5|Box 2M scan|55.9273
+160|8d987df|5|Box 2M unindexed|112.6145
+14|3e0f1fc|5|add 10k,min_len100 scan|0.0617
+14|3e0f1fc|5|add 10k,min_len100 unindexed|0.1132
+14|3e0f1fc|5|add 10k,min_len100 uncached|0.0356
+14|3e0f1fc|5|add 100k scan|0.4445
+14|3e0f1fc|5|add 100k unindexed|0.8012
+14|3e0f1fc|5|add 100k uncached|0.1623
+14|3e0f1fc|5|add 1M scan|1.7872
+14|3e0f1fc|5|add 1M unindexed|5.1541
+14|3e0f1fc|5|add 1M uncached|0.2907
+14|3e0f1fc|5|add 50M scan|74.6541
+14|3e0f1fc|5|add 50M unindexed|288.7565
+14|3e0f1fc|5|add 50M uncached|44.5579
+14|3e0f1fc|5|add 50M,min_len n/64 scan|72.4596
+14|3e0f1fc|5|add 50M,min_len n/64 unindexed|279.4195
+14|3e0f1fc|5|add 50M,min_len n/64 uncached|42.6139
+14|3e0f1fc|5|2x2 10M scan|60.0771
+14|3e0f1fc|5|2x2 10M uncached|36.1086
+14|3e0f1fc|5|64x64 2k scan|41.7646
+14|3e0f1fc|5|64x64 2k unindexed|38.9439
+14|3e0f1fc|5|64x64 2k uncached|38.1247
+14|3e0f1fc|5|Box 2M scan|74.2469
+14|3e0f1fc|5|Box 2M unindexed|77.2672
+14|8d987df|5|add 10k,min_len100 scan|0.0391
+14|8d987df|5|add 10k,min_len100 unindexed|0.0907
+14|8d987df|5|add 10k,min_len100 uncached|0.0356
+14|8d987df|5|add 100k scan|0.4351
+14|8d987df|5|add 100k unindexed|0.7880
+14|8d987df|5|add 100k uncached|0.1649
+14|8d987df|5|add 1M scan|1.7696
+14|8d987df|5|add 1M unindexed|5.1591
+14|8d987df|5|add 1M uncached|0.2933
+14|8d987df|5|add 50M scan|73.0247
+14|8d987df|5|add 50M unindexed|287.6314
+14|8d987df|5|add 50M uncached|43.7052
+14|8d987df|5|add 50M,min_len n/64 scan|73.2091
+14|8d987df|5|add 50M,min_len n/64 unindexed|284.3139
+14|8d987df|5|add 50M,min_len n/64 uncached|43.0047
+14|8d987df|5|2x2 10M scan|60.0133
+14|8d987df|5|2x2 10M uncached|36.0223
+14|8d987df|5|64x64 2k scan|10.7419
+14|8d987df|5|64x64 2k unindexed|10.7841
+14|8d987df|5|64x64 2k uncached|10.5358
+14|8d987df|5|Box 2M scan|55.1542
+14|8d987df|5|Box 2M unindexed|66.3826
+80|8d987df|6|add 10k,min_len100 scan|0.1687
+80|8d987df|6|add 10k,min_len100 unindexed|0.3305
+80|8d987df|6|add 10k,min_len100 uncached|0.1592
+80|8d987df|6|add 100k scan|2.2797
+80|8d987df|6|add 100k unindexed|6.3269
+80|8d987df|6|add 100k uncached|3.0582
+80|8d987df|6|add 1M scan|4.8630
+80|8d987df|6|add 1M unindexed|14.6353
+80|8d987df|6|add 1M uncached|4.2995
+80|8d987df|6|add 50M scan|88.5904
+80|8d987df|6|add 50M unindexed|321.9550
+80|8d987df|6|add 50M uncached|55.8128
+80|8d987df|6|add 50M,min_len n/64 scan|75.1254
+80|8d987df|6|add 50M,min_len n/64 unindexed|277.7450
+80|8d987df|6|add 50M,min_len n/64 uncached|44.2919
+80|8d987df|6|2x2 10M scan|69.8259
+80|8d987df|6|2x2 10M uncached|48.5535
+80|8d987df|6|64x64 2k scan|8.1651
+80|8d987df|6|64x64 2k unindexed|8.8651
+80|8d987df|6|64x64 2k uncached|8.5244
+80|8d987df|6|Box 2M scan|45.0863
+80|8d987df|6|Box 2M unindexed|89.3358
+80|3e0f1fc|6|add 10k,min_len100 scan|0.4451
+80|3e0f1fc|6|add 10k,min_len100 unindexed|0.7394
+80|3e0f1fc|6|add 10k,min_len100 uncached|0.1888
+80|3e0f1fc|6|add 100k scan|2.4572
+80|3e0f1fc|6|add 100k unindexed|6.5346
+80|3e0f1fc|6|add 100k uncached|3.2351
+80|3e0f1fc|6|add 1M scan|5.2640
+80|3e0f1fc|6|add 1M unindexed|15.3916
+80|3e0f1fc|6|add 1M uncached|4.5006
+80|3e0f1fc|6|add 50M scan|85.0001
+80|3e0f1fc|6|add 50M unindexed|321.8750
+80|3e0f1fc|6|add 50M uncached|55.9456
+80|3e0f1fc|6|add 50M,min_len n/64 scan|74.7835
+80|3e0f1fc|6|add 50M,min_len n/64 unindexed|276.8555
+80|3e0f1fc|6|add 50M,min_len n/64 uncached|44.0910
+80|3e0f1fc|6|2x2 10M scan|68.1596
+80|3e0f1fc|6|2x2 10M uncached|46.4146
+80|3e0f1fc|6|64x64 2k scan|71.7309
+80|3e0f1fc|6|64x64 2k unindexed|72.3228
+80|3e0f1fc|6|64x64 2k uncached|71.9595
+80|3e0f1fc|6|Box 2M scan|92.1310
+80|3e0f1fc|6|Box 2M unindexed|129.9469
+160|8d987df|6|add 10k,min_len100 scan|0.3247
+160|8d987df|6|add 10k,min_len100 unindexed|0.4910
+160|8d987df|6|add 10k,min_len100 uncached|0.4270
+160|8d987df|6|add 100k scan|4.0034
+160|8d987df|6|add 100k unindexed|11.5126
+160|8d987df|6|add 100k uncached|7.1372
+160|8d987df|6|add 1M scan|9.6746
+160|8d987df|6|add 1M unindexed|30.6397
+160|8d987df|6|add 1M uncached|12.0442
+160|8d987df|6|add 50M scan|99.3930
+160|8d987df|6|add 50M unindexed|387.8214
+160|8d987df|6|add 50M uncached|76.1350
+160|8d987df|6|add 50M,min_len n/64 scan|76.8867
+160|8d987df|6|add 50M,min_len n/64 unindexed|275.9431
+160|8d987df|6|add 50M,min_len n/64 uncached|46.1096
+160|8d987df|6|2x2 10M scan|87.9768
+160|8d987df|6|2x2 10M uncached|78.1078
+160|8d987df|6|64x64 2k scan|11.2150
+160|8d987df|6|64x64 2k unindexed|12.2679
+160|8d987df|6|64x64 2k uncached|11.8625
+160|8d987df|6|Box 2M scan|57.3862
+160|8d987df|6|Box 2M unindexed|111.9874
+160|3e0f1fc|6|add 10k,min_len100 scan|0.6751
+160|3e0f1fc|6|add 10k,min_len100 unindexed|0.8477
+160|3e0f1fc|6|add 10k,min_len100 uncached|0.4110
+160|3e0f1fc|6|add 100k scan|3.8279
+160|3e0f1fc|6|add 100k unindexed|11.2865
+160|3e0f1fc|6|add 100k uncached|6.9045
+160|3e0f1fc|6|add 1M scan|9.7671
+160|3e0f1fc|6|add 1M unindexed|31.9049
+160|3e0f1fc|6|add 1M uncached|11.6869
+160|3e0f1fc|6|add 50M scan|97.5486
+160|3e0f1fc|6|add 50M unindexed|387.2706
+160|3e0f1fc|6|add 50M uncached|77.0757
+160|3e0f1fc|6|add 50M,min_len n/64 scan|78.2643
+160|3e0f1fc|6|add 50M,min_len n/64 unindexed|278.1224
+160|3e0f1fc|6|add 50M,min_len n/64 uncached|43.4266
+160|3e0f1fc|6|2x2 10M scan|82.4432
+160|3e0f1fc|6|2x2 10M uncached|71.8428
+160|3e0f1fc|6|64x64 2k scan|73.3861
+160|3e0f1fc|6|64x64 2k unindexed|73.7980
+160|3e0f1fc|6|64x64 2k uncached|74.0194
+160|3e0f1fc|6|Box 2M scan|124.5876
+160|3e0f1fc|6|Box 2M unindexed|193.7181
+14|8d987df|6|add 10k,min_len100 scan|0.0395
+14|8d987df|6|add 10k,min_len100 unindexed|0.0887
+14|8d987df|6|add 10k,min_len100 uncached|0.0359
+14|8d987df|6|add 100k scan|0.4297
+14|8d987df|6|add 100k unindexed|0.7950
+14|8d987df|6|add 100k uncached|0.1606
+14|8d987df|6|add 1M scan|1.7638
+14|8d987df|6|add 1M unindexed|5.2135
+14|8d987df|6|add 1M uncached|0.2856
+14|8d987df|6|add 50M scan|74.6479
+14|8d987df|6|add 50M unindexed|285.4265
+14|8d987df|6|add 50M uncached|44.1640
+14|8d987df|6|add 50M,min_len n/64 scan|73.1728
+14|8d987df|6|add 50M,min_len n/64 unindexed|279.4463
+14|8d987df|6|add 50M,min_len n/64 uncached|42.8290
+14|8d987df|6|2x2 10M scan|59.8274
+14|8d987df|6|2x2 10M uncached|36.0555
+14|8d987df|6|64x64 2k scan|10.8612
+14|8d987df|6|64x64 2k unindexed|10.9170
+14|8d987df|6|64x64 2k uncached|10.6797
+14|8d987df|6|Box 2M scan|53.7939
+14|8d987df|6|Box 2M unindexed|59.9506
+14|3e0f1fc|6|add 10k,min_len100 scan|0.0604
+14|3e0f1fc|6|add 10k,min_len100 unindexed|0.1122
+14|3e0f1fc|6|add 10k,min_len100 uncached|0.0352
+14|3e0f1fc|6|add 100k scan|0.4367
+14|3e0f1fc|6|add 100k unindexed|0.7925
+14|3e0f1fc|6|add 100k uncached|0.1579
+14|3e0f1fc|6|add 1M scan|1.7429
+14|3e0f1fc|6|add 1M unindexed|5.1619
+14|3e0f1fc|6|add 1M uncached|0.2852
+14|3e0f1fc|6|add 50M scan|76.0461
+14|3e0f1fc|6|add 50M unindexed|297.1079
+14|3e0f1fc|6|add 50M uncached|44.8270
+14|3e0f1fc|6|add 50M,min_len n/64 scan|73.2401
+14|3e0f1fc|6|add 50M,min_len n/64 unindexed|281.7101
+14|3e0f1fc|6|add 50M,min_len n/64 uncached|43.7951
+14|3e0f1fc|6|2x2 10M scan|61.2268
+14|3e0f1fc|6|2x2 10M uncached|36.5092
+14|3e0f1fc|6|64x64 2k scan|39.9958
+14|3e0f1fc|6|64x64 2k unindexed|39.6490
+14|3e0f1fc|6|64x64 2k uncached|40.1454
+14|3e0f1fc|6|Box 2M scan|75.0426
+14|3e0f1fc|6|Box 2M unindexed|76.1579
+40|8d987df|6|add 10k,min_len100 scan|0.0680
+40|8d987df|6|add 10k,min_len100 unindexed|0.0970
+40|8d987df|6|add 10k,min_len100 uncached|0.0599
+40|8d987df|6|add 100k scan|0.8408
+40|8d987df|6|add 100k unindexed|2.2271
+40|8d987df|6|add 100k uncached|0.7800
+40|8d987df|6|add 1M scan|2.3698
+40|8d987df|6|add 1M unindexed|7.2069
+40|8d987df|6|add 1M uncached|1.1170
+40|8d987df|6|add 50M scan|63.3990
+40|8d987df|6|add 50M unindexed|262.9842
+40|8d987df|6|add 50M uncached|36.4659
+40|8d987df|6|add 50M,min_len n/64 scan|59.9345
+40|8d987df|6|add 50M,min_len n/64 unindexed|261.5885
+40|8d987df|6|add 50M,min_len n/64 uncached|35.0670
+40|8d987df|6|2x2 10M scan|51.8673
+40|8d987df|6|2x2 10M uncached|31.6026
+40|8d987df|6|64x64 2k scan|7.4476
+40|8d987df|6|64x64 2k unindexed|8.0728
+40|8d987df|6|64x64 2k uncached|7.5280
+40|8d987df|6|Box 2M scan|40.6626
+40|8d987df|6|Box 2M unindexed|58.7084
+40|3e0f1fc|6|add 10k,min_len100 scan|0.1551
+40|3e0f1fc|6|add 10k,min_len100 unindexed|0.1896
+40|3e0f1fc|6|add 10k,min_len100 uncached|0.0673
+40|3e0f1fc|6|add 100k scan|0.8931
+40|3e0f1fc|6|add 100k unindexed|2.2864
+40|3e0f1fc|6|add 100k uncached|0.7648
+40|3e0f1fc|6|add 1M scan|2.3047
+40|3e0f1fc|6|add 1M unindexed|7.2500
+40|3e0f1fc|6|add 1M uncached|1.0975
+40|3e0f1fc|6|add 50M scan|63.4799
+40|3e0f1fc|6|add 50M unindexed|266.5650
+40|3e0f1fc|6|add 50M uncached|36.5515
+40|3e0f1fc|6|add 50M,min_len n/64 scan|59.1632
+40|3e0f1fc|6|add 50M,min_len n/64 unindexed|262.1839
+40|3e0f1fc|6|add 50M,min_len n/64 uncached|34.6853
+40|3e0f1fc|6|2x2 10M scan|51.7815
+40|3e0f1fc|6|2x2 10M uncached|31.9596
+40|3e0f1fc|6|64x64 2k scan|64.7347
+40|3e0f1fc|6|64x64 2k unindexed|64.9527
+40|3e0f1fc|6|64x64 2k uncached|65.1988
+40|3e0f1fc|6|Box 2M scan|69.9670
+40|3e0f1fc|6|Box 2M unindexed|84.4194
