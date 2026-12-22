@@ -18,6 +18,10 @@ const PARALLEL_AFTER: Duration = Duration::from_micros(50);
 // is usually slower.
 const PARALLEL_MIN_OP: Duration = Duration::from_nanos(50);
 
+// The parallel version does about twice as many ops, so with fewer totals than
+// this left it is no faster.
+const PARALLEL_MIN_REST: usize = 16;
+
 // Reading the clock costs more than a cheap op, so after the first few
 // iterations only read it this often. Must be a power of two.
 const CLOCK_CHECK_INTERVAL: usize = 16;
@@ -42,18 +46,22 @@ where
     offsets.push(id);
 
     // Only start the clock if going parallel is possible and could help.
-    let start = if HAS_CLOCK && rayon::current_num_threads() > 1 {
+    let start = if HAS_CLOCK && rayon::current_num_threads() > 2 {
         Some(Instant::now())
     } else {
         None
     };
     while offsets.len() < num_chunks {
         let i = offsets.len();
+        let enough_left = num_chunks - i > PARALLEL_MIN_REST;
         let next = scan_op(&offsets[i - 1], total(i - 1));
         offsets.push(next);
         if let Some(start) = start {
             let check_clock = i.is_power_of_two() || i & (CLOCK_CHECK_INTERVAL - 1) == 0;
-            if check_clock && start.elapsed() > PARALLEL_AFTER.max(PARALLEL_MIN_OP * i as u32) {
+            if enough_left
+                && check_clock
+                && start.elapsed() > PARALLEL_AFTER.max(PARALLEL_MIN_OP * i as u32)
+            {
                 break;
             }
         }
@@ -76,8 +84,9 @@ where
 /// with `out[j] = base ⊕ total(lo) ⊕ ... ⊕ total(lo + j)`.
 ///
 /// Blocked parallel scan: reduce blocks of chunk totals in parallel, scan the
-/// block sums sequentially, then scan within each block in parallel. With
-/// blocks of about sqrt(2m) chunks, the sequential part is O(sqrt(m)) ops.
+/// block sums sequentially, then scan within each block in parallel. With b
+/// blocks the longest path is about 2m/b + b ops, so sqrt(2m) blocks is best,
+/// but more blocks than threads only adds sequential work.
 fn offsets_parallel<'a, T, P, F>(
     range: std::ops::Range<usize>,
     total: &F,
@@ -95,7 +104,9 @@ where
     }
     // At least 2, so that every block except the last has an owned sum
     // (`T` isn't `Clone`). The last block's sum is never needed.
-    let block_len = (((2 * m) as f64).sqrt() as usize).max(2);
+    let max_blocks = rayon::current_num_threads();
+    let blocks = (((2 * m) as f64).sqrt() as usize).clamp(1, max_blocks);
+    let block_len = m.div_ceil(blocks).max(2);
     let num_blocks = m.div_ceil(block_len);
     let block = |b: usize| {
         let lo = range.start + b * block_len;
@@ -184,13 +195,13 @@ mod tests {
 
     #[test]
     fn chunk_offsets_over_budget_after_one_op() {
-        // The first clock check already exceeds the budget: with 2 chunks
-        // nothing is left to do in parallel, with more the rest starts at 1.
+        // The first clock check already exceeds the budget. With few chunks
+        // left the loop stays sequential; with more, the rest starts at 1.
         let slow = |a: &String, b: &String| {
             std::thread::sleep(PARALLEL_AFTER + Duration::from_micros(10));
             concat(a, b)
         };
-        for n in 0..6 {
+        for n in (0..6).chain(PARALLEL_MIN_REST..PARALLEL_MIN_REST + 6) {
             let totals: Vec<String> = (0..n).map(|i| format!("{i},")).collect();
             let want: Vec<String> = (0..n).map(|i| totals[..i].concat()).collect();
             let got = chunk_offsets(n, |i| &totals[i], &slow, String::new());
