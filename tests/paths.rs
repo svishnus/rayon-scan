@@ -117,6 +117,24 @@ fn test_indexed_adaptors() {
 }
 
 #[test]
+fn test_output_with_max_len() {
+    // An explicit `with_max_len` on the output is honored, however coarsely
+    // the input was split.
+    let v = vec![1u64; 1000];
+    for min_len in [1usize, 100, usize::MAX] {
+        let largest = v
+            .par_iter()
+            .copied()
+            .with_min_len(min_len)
+            .scan(add, 0)
+            .with_max_len(1)
+            .fold(|| 0, |n, _| n + 1)
+            .max();
+        assert_eq!(largest, Some(1), "min_len={min_len}");
+    }
+}
+
+#[test]
 fn test_non_commutative() {
     // String concatenation is associative but not commutative, so any
     // ordering mistake shows up in the output.
